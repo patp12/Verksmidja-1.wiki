@@ -1,4 +1,4 @@
-**Menu**
+**Efnisyfirlit**
 
 * [Verkefni 1](https://github.com/patp12/Verksmidja-1/wiki/Verkefni-1)
 * [Verkefni 3]()
