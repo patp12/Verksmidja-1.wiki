@@ -1,1 +1,3 @@
-__Verkefni 3__
+**Verkefni 3**
+
+---
