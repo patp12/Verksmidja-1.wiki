@@ -7,6 +7,9 @@
 **Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?**
 *	- Servo Motor er tæki sem getur stjórnað vélum. DC mótor er notaður við snúning mótorásar til að knýja hluti til að hreyfa sig.
 ---
+5.2
+*Gerði það í tímanum.*
+---
 5.3
 **Hver er munurinn á rafhlöðu og rafþétti?**
 *       - Rafhlaða: tæki sem getur breytt efnaorku í raforku.
@@ -17,6 +20,9 @@
 
 **Afhverju er heppilegt að nota rafþéttir með mótor?**
 *       - Servo motorin getur gert villu ef það er keyrt beint frá arduino-inu, servoinn er að nota mikla orku, sérstaklega mikið í einu við ræsingu þessi orka getur haft arduinoið endurræst sig þegar undir svona mikið álag.
+---
+5.4
+*Gerði það lika í tímanum.*
 ---
 5.5 
 **Hvað er átt við með free current í rafmótorum?**
